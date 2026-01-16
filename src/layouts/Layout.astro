@@ -1,5 +1,20 @@
 ---             
 import '../styles/global.css'
+
+import '@fontsource/poppins/900.css';
+// Supports weights 200-800
+import '@fontsource-variable/manrope';
+// Supports weights 100-900
+import '@fontsource-variable/inter';
+// Supports weights 100-900
+import '@fontsource-variable/montserrat';
+import '@fontsource/anton';
+
+
+import Header from "../components/Interface/Header";
+import Footer from "../components/Interface/Footer";
+
+const { title, description } = Astro.props;
 ---  
 
 
@@ -10,10 +25,15 @@ import '../styles/global.css'
 		<meta name="viewport" content="width=device-width" />
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 		<meta name="generator" content={Astro.generator} />
-		<title>Astro Basics</title>
+		<title>MyRise Platform</title>
+		<title>{title}</title>
+		<meta name="title" content={title} />
+		<meta name="description" content={description} />
 	</head>
-	<body>
+	<body class="font-manrope font-semibold">
+		<Header client:load/>
 		<slot />
+		<Footer />
 	</body>
 </html>
 

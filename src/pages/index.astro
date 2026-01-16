@@ -1,11 +1,33 @@
 ---
-import Welcome from '../components/Welcome.astro';
+import Hero from '../components/Sections/Hero';
+import AthleteJourney from '../components/Sections/AthleteJourney';
+import CommunityProof from '../components/Sections/CommunityProof';
+import MobileView from '../components/Sections/MobileView';
+import KeyFeatures from '../components/Sections/KeyFeatures';
+import ProblemMission from '../components/Sections/ProblemMission';
+import RaceSpotlight from '../components/Sections/RaceSpotlight';
+import Countdown from '../components/Sections/Countdown';
+import Events from '../components/Sections/Events';
+import AppPreview from '../components/Sections/AppPreview';
 import Layout from '../layouts/Layout.astro';
 
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
 ---
 
-<Layout>
-	<Welcome />
+<Layout
+	title="Krityam | Build Fast. Scale Smart. Launch Better."
+	description="From MVP to full-scale apps, Krityam builds high-performance digital products for startups and enterprises. We help businesses build MVPs, scale apps, and deliver full-stack digital experiences with speed and precision."
+	pubDate={new Date()}
+>
+    <main class="w-full">
+		<Hero client:load/>
+		<ProblemMission client:load/>
+		<RaceSpotlight client:load/>
+		<Countdown client:load/>
+		<Events client:load/>
+		<KeyFeatures client:load/>
+		<!-- <MobileView client:load/> -->
+		<AthleteJourney client:load/>
+		<CommunityProof client:load/>
+		<AppPreview client:load/>
+	</main>
 </Layout>

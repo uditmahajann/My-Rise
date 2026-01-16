@@ -1,1 +1,55 @@
 @import "tailwindcss";
+
+@theme {
+
+    --font-manrope: 'Manrope Variable', sans-serif;
+    --font-montserrat: 'Montserrat Variable', sans-serif;
+    --font-poppins: 'Poppins', sans-serif;
+    --font-inter: 'Inter Variable', sans-serif;
+    --font-anton: 'Anton', sans-serif;
+    --font-bebas: "Bebas Neue", sans-serif;
+
+    
+    --color-primaryred: #D7261D;
+    --color-primaryorange: #FF6700;
+
+    --color-secondaryred: #FF5050;
+    --color-secondaryorange: #F4552C;
+
+    --color-accentlight: #FDDC86;
+    --color-accentdark: #F88C2A;
+
+    --color-flame: #FCA72E;
+
+    --gradient-primaryright: linear-gradient(to right, #D7261D, #FCA72E);
+
+    --gradient-primarybottom: linear-gradient(to bottom, #D7261D, #FCA72E);
+
+}
+
+
+@keyframes glow-border {
+    0% {
+        clip-path: inset(0 100% 100% 0);
+    }
+
+    25% {
+        clip-path: inset(0 0 100% 0);
+    }
+
+    50% {
+        clip-path: inset(0 0 0 0);
+    }
+
+    75% {
+        clip-path: inset(100% 0 0 0);
+    }
+
+    100% {
+        clip-path: inset(100% 100% 0 0);
+    }
+}
+
+.animate-glow-border {
+    animation: glow-border 2s linear forwards;
+}
