@@ -23,6 +23,9 @@ importers:
       '@fontsource/anton':
         specifier: ^5.2.7
         version: 5.2.7
+      '@fontsource/bebas-neue':
+        specifier: ^5.2.7
+        version: 5.2.7
       '@fontsource/poppins':
         specifier: ^5.2.7
         version: 5.2.7
@@ -348,6 +351,9 @@ packages:
 
   '@fontsource/anton@5.2.7':
     resolution: {integrity: sha512-fiPl7Kx0HC50Ws2uRkNC+QLVK8xPFUB9E+IxFdSA6tbNTZWe7HOq8IxYqkERIzsIBvYj6nrU+7uNMUM9vNLxig==}
+
+  '@fontsource/bebas-neue@5.2.7':
+    resolution: {integrity: sha512-DsmBrmq55d9BCU0mt4DT4RZDdH8vhWRKEUOfbuNB1EEjMuwbtFvM8N+3gIlkYSFbsb10P8Q19BV5OdpMu2h0fA==}
 
   '@fontsource/poppins@5.2.7':
     resolution: {integrity: sha512-6uQyPmseo4FgI97WIhA4yWRlNaoLk4vSDK/PyRwdqqZb5zAEuc+Kunt8JTMcsHYUEGYBtN15SNkMajMdqUSUmg==}
@@ -2234,6 +2240,8 @@ snapshots:
   '@fontsource-variable/montserrat@5.2.8': {}
 
   '@fontsource/anton@5.2.7': {}
+
+  '@fontsource/bebas-neue@5.2.7': {}
 
   '@fontsource/poppins@5.2.7': {}
 
